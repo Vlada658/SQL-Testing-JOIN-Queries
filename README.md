@@ -10,4 +10,6 @@
   - LEFT JOIN / RIGHT JOIN  
   - вложенных запросов (subqueries)  
 - Получение данных из связанных таблиц  
-- Использование псевдонимов таблиц для повышения читаемости запросов  
+- Использование псевдонимов таблиц для повышения читаемости запросов
+
+  Результат: https://docs.google.com/spreadsheets/d/154mW40HSMbfl6F_UPeWV245Z9JnD03rtdgxgxQNZyIQ/edit?usp=sharing
